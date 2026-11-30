@@ -1,69 +1,74 @@
 {
-  "updated": "2026-11-16",
-  "note": "Rankings publicos: Netflix Top 10 oficial do Brasil (semana 02/11 a 08/11/2026) e JustWatch Brasil (mais buscados, 02/11 a 08/11/2026). Outros servicos omitidos por falta de dados recentes confiaveis do Brasil. Cada titulo traz nomes alternativos (ingles e portugues) para achar na lista.",
+  "updated": "2026-11-30",
+  "note": "Ranking publico: Netflix Top 10 oficial do Brasil (semana 16/11 a 22/11/2026). Outros servicos omitidos: as paginas do FlixPatrol so trouxeram dados antigos (cache). Cada titulo traz nomes alternativos (ingles e portugues) para achar na lista.",
   "trending": {
     "movies": [
+      [
+        "Guarding Stars"
+      ],
+      [
+        "The Unthinkable Daughter"
+      ],
+      [
+        "Steps"
+      ],
+      [
+        "Never Surrender"
+      ],
+      [
+        "Heartland"
+      ],
+      [
+        "Dr. Seuss' The Grinch",
+        "The Grinch",
+        "O Grinch"
+      ],
       [
         "My Best Friend"
       ],
       [
-        "Collision Course",
-        "Rota de Colisão"
+        "The Gospel of Christmas"
       ],
       [
-        "Sniper: The Last Stand",
-        "Sniper: A Última Resistência"
+        "The Christmas Switch"
       ],
       [
         "The One"
-      ],
-      [
-        "Final Destination: Bloodlines",
-        "Premonição 6: Laços de Sangue",
-        "Premonição 6"
-      ],
-      [
-        "Thanksgiving",
-        "Feriado Sangrento"
-      ],
-      [
-        "Heist"
-      ],
-      [
-        "A Dog's Perfect Christmas"
-      ],
-      [
-        "Sing",
-        "Sing: Quem Canta Seus Males Espanta"
-      ],
-      [
-        "Christmas at the Palace"
       ]
     ],
     "series": [
       [
-        "VisionQuest"
+        "The Body",
+        "O Corpo"
       ],
       [
-        "The Gift of Deceit"
+        "The Law of Beasts"
+      ],
+      [
+        "The Empress",
+        "A Imperatriz"
+      ],
+      [
+        "Valentina and the 12 Signs"
+      ],
+      [
+        "Murder in Galicia"
       ],
       [
         "Lupin"
       ],
       [
-        "A Couple of Lies"
+        "Alicia's Law"
       ],
       [
-        "Dead-End Job"
+        "ChiaroScuro"
       ],
       [
-        "Taken: Natalee Holloway"
+        "Doozie's Doghouse"
       ],
       [
-        "Anaesthesia"
-      ],
-      [
-        "Where the Mask Ends"
+        "Lottie Dottie Chicken",
+        "Galinha Pintadinha"
       ]
     ]
   },
@@ -71,63 +76,71 @@
     "netflix": {
       "movies": [
         [
+          "Guarding Stars"
+        ],
+        [
+          "The Unthinkable Daughter"
+        ],
+        [
+          "Steps"
+        ],
+        [
+          "Never Surrender"
+        ],
+        [
+          "Heartland"
+        ],
+        [
+          "Dr. Seuss' The Grinch",
+          "The Grinch",
+          "O Grinch"
+        ],
+        [
           "My Best Friend"
         ],
         [
-          "Collision Course",
-          "Rota de Colisão"
+          "The Gospel of Christmas"
         ],
         [
-          "Sniper: The Last Stand",
-          "Sniper: A Última Resistência"
+          "The Christmas Switch"
         ],
         [
           "The One"
-        ],
-        [
-          "Final Destination: Bloodlines",
-          "Premonição 6: Laços de Sangue",
-          "Premonição 6"
-        ],
-        [
-          "Thanksgiving",
-          "Feriado Sangrento"
-        ],
-        [
-          "Heist"
-        ],
-        [
-          "A Dog's Perfect Christmas"
-        ],
-        [
-          "Sing",
-          "Sing: Quem Canta Seus Males Espanta"
-        ],
-        [
-          "Christmas at the Palace"
         ]
       ],
       "series": [
         [
-          "The Gift of Deceit"
+          "The Body",
+          "O Corpo"
+        ],
+        [
+          "The Law of Beasts"
+        ],
+        [
+          "The Empress",
+          "A Imperatriz"
+        ],
+        [
+          "Valentina and the 12 Signs"
+        ],
+        [
+          "Murder in Galicia"
         ],
         [
           "Lupin"
         ],
         [
-          "A Couple of Lies"
+          "Alicia's Law"
         ],
         [
-          "Dead-End Job"
+          "ChiaroScuro"
         ],
         [
-          "Taken: Natalee Holloway"
+          "Doozie's Doghouse"
         ],
         [
-          "Anaesthesia"
-        ],
-        [
-          "Where the Mask Ends"
+          "Lottie Dottie Chicken",
+          "Galinha Pintadinha"
         ]
       ]
     }
