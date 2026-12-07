@@ -1,22 +1,25 @@
 {
-  "updated": "2026-11-30",
-  "note": "Ranking publico: Netflix Top 10 oficial do Brasil (semana 16/11 a 22/11/2026). Outros servicos omitidos: as paginas do FlixPatrol so trouxeram dados antigos (cache). Cada titulo traz nomes alternativos (ingles e portugues) para achar na lista.",
+  "updated": "2026-12-07",
+  "note": "Ranking publico: Netflix Top 10 oficial do Brasil (semana 23/11 a 29/11/2026). Outros servicos omitidos: as paginas do FlixPatrol so trouxeram dados antigos (cache). Cada titulo traz nomes alternativos (ingles e portugues) para achar na lista.",
   "trending": {
     "movies": [
-      [
-        "Guarding Stars"
-      ],
-      [
-        "The Unthinkable Daughter"
-      ],
       [
         "Steps"
       ],
       [
-        "Never Surrender"
+        "Guarding Stars"
       ],
       [
-        "Heartland"
+        "The Mosquito Bowl"
+      ],
+      [
+        "The Hunchback, Soul of Paris"
+      ],
+      [
+        "Galinha Pintadinha - O Filme"
+      ],
+      [
+        "Ordinary Angels"
       ],
       [
         "Dr. Seuss' The Grinch",
@@ -24,51 +27,50 @@
         "O Grinch"
       ],
       [
+        "Tarot",
+        "Tarô da Morte"
+      ],
+      [
+        "Never Surrender"
+      ],
+      [
         "My Best Friend"
-      ],
-      [
-        "The Gospel of Christmas"
-      ],
-      [
-        "The Christmas Switch"
-      ],
-      [
-        "The One"
       ]
     ],
     "series": [
+      [
+        "Stranded with My Mother-in-Law",
+        "Ilhados com a Sogra"
+      ],
+      [
+        "Valentina and the 12 Signs"
+      ],
       [
         "The Body",
         "O Corpo"
       ],
       [
-        "The Law of Beasts"
+        "The Trials of Karen Read"
       ],
       [
         "The Empress",
         "A Imperatriz"
       ],
       [
-        "Valentina and the 12 Signs"
+        "The Law of Beasts"
       ],
       [
-        "Murder in Galicia"
+        "De guardia"
+      ],
+      [
+        "Lottie Dottie Chicken",
+        "Galinha Pintadinha"
       ],
       [
         "Lupin"
       ],
       [
-        "Alicia's Law"
-      ],
-      [
-        "ChiaroScuro"
-      ],
-      [
-        "Doozie's Doghouse"
-      ],
-      [
-        "Lottie Dottie Chicken",
-        "Galinha Pintadinha"
+        "Salish's 12 Games of Christmas"
       ]
     ]
   },
@@ -76,19 +78,22 @@
     "netflix": {
       "movies": [
         [
-          "Guarding Stars"
-        ],
-        [
-          "The Unthinkable Daughter"
-        ],
-        [
           "Steps"
         ],
         [
-          "Never Surrender"
+          "Guarding Stars"
         ],
         [
-          "Heartland"
+          "The Mosquito Bowl"
+        ],
+        [
+          "The Hunchback, Soul of Paris"
+        ],
+        [
+          "Galinha Pintadinha - O Filme"
+        ],
+        [
+          "Ordinary Angels"
         ],
         [
           "Dr. Seuss' The Grinch",
@@ -96,51 +101,50 @@
           "O Grinch"
         ],
         [
+          "Tarot",
+          "Tarô da Morte"
+        ],
+        [
+          "Never Surrender"
+        ],
+        [
           "My Best Friend"
-        ],
-        [
-          "The Gospel of Christmas"
-        ],
-        [
-          "The Christmas Switch"
-        ],
-        [
-          "The One"
         ]
       ],
       "series": [
+        [
+          "Stranded with My Mother-in-Law",
+          "Ilhados com a Sogra"
+        ],
+        [
+          "Valentina and the 12 Signs"
+        ],
         [
           "The Body",
           "O Corpo"
         ],
         [
-          "The Law of Beasts"
+          "The Trials of Karen Read"
         ],
         [
           "The Empress",
           "A Imperatriz"
         ],
         [
-          "Valentina and the 12 Signs"
+          "The Law of Beasts"
         ],
         [
-          "Murder in Galicia"
+          "De guardia"
+        ],
+        [
+          "Lottie Dottie Chicken",
+          "Galinha Pintadinha"
         ],
         [
           "Lupin"
         ],
         [
-          "Alicia's Law"
-        ],
-        [
-          "ChiaroScuro"
-        ],
-        [
-          "Doozie's Doghouse"
-        ],
-        [
-          "Lottie Dottie Chicken",
-          "Galinha Pintadinha"
+          "Salish's 12 Games of Christmas"
         ]
       ]
     }
