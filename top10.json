@@ -1,40 +1,40 @@
 {
-  "updated": "2026-12-07",
-  "note": "Ranking publico: Netflix Top 10 oficial do Brasil (semana 23/11 a 29/11/2026). Outros servicos omitidos: as paginas do FlixPatrol so trouxeram dados antigos (cache). Cada titulo traz nomes alternativos (ingles e portugues) para achar na lista.",
+  "updated": "2026-12-14",
+  "note": "Ranking publico: Netflix Top 10 oficial do Brasil (semana 30/11 a 06/12/2026) e FlixPatrol Brasil (13/12/2026) para Disney+, Prime Video, HBO Max e Paramount+. Globoplay e Apple TV omitidos por falta de dados completos. Cada titulo traz nomes alternativos (ingles e portugues) para achar na lista.",
   "trending": {
     "movies": [
+      [
+        "Rio 2"
+      ],
+      [
+        "Avengers: Endgame",
+        "Vingadores: Ultimato"
+      ],
+      [
+        "Disclosure Day"
+      ],
+      [
+        "Real Steel",
+        "Gigantes de Aço"
+      ],
+      [
+        "Practical Magic 2"
+      ],
+      [
+        "In a Holidaze"
+      ],
+      [
+        "The Dog Stars"
+      ],
+      [
+        "Home Alone",
+        "Esqueceram de Mim"
+      ],
       [
         "Steps"
       ],
       [
-        "Guarding Stars"
-      ],
-      [
-        "The Mosquito Bowl"
-      ],
-      [
-        "The Hunchback, Soul of Paris"
-      ],
-      [
-        "Galinha Pintadinha - O Filme"
-      ],
-      [
-        "Ordinary Angels"
-      ],
-      [
-        "Dr. Seuss' The Grinch",
-        "The Grinch",
-        "O Grinch"
-      ],
-      [
-        "Tarot",
-        "Tarô da Morte"
-      ],
-      [
-        "Never Surrender"
-      ],
-      [
-        "My Best Friend"
+        "Rio"
       ]
     ],
     "series": [
@@ -43,34 +43,36 @@
         "Ilhados com a Sogra"
       ],
       [
-        "Valentina and the 12 Signs"
+        "Percy Jackson and the Olympians",
+        "Percy Jackson e os Olimpianos"
+      ],
+      [
+        "Maxton Hall - The World Between Us",
+        "Maxton Hall: O Mundo Entre Nós"
+      ],
+      [
+        "Trinity"
+      ],
+      [
+        "Pride and Prejudice",
+        "Orgulho e Preconceito"
+      ],
+      [
+        "The Chosen"
+      ],
+      [
+        "MasterChef: Professionals (BR)",
+        "MasterChef Profissionais"
+      ],
+      [
+        "Tulsa King"
       ],
       [
         "The Body",
         "O Corpo"
       ],
       [
-        "The Trials of Karen Read"
-      ],
-      [
-        "The Empress",
-        "A Imperatriz"
-      ],
-      [
-        "The Law of Beasts"
-      ],
-      [
-        "De guardia"
-      ],
-      [
-        "Lottie Dottie Chicken",
-        "Galinha Pintadinha"
-      ],
-      [
-        "Lupin"
-      ],
-      [
-        "Salish's 12 Games of Christmas"
+        "Loki"
       ]
     ]
   },
@@ -78,37 +80,36 @@
     "netflix": {
       "movies": [
         [
-          "Steps"
+          "Rio 2"
         ],
         [
-          "Guarding Stars"
+          "Rio"
         ],
         [
-          "The Mosquito Bowl"
+          "Real Steel",
+          "Gigantes de Aço"
+        ],
+        [
+          "In a Holidaze"
         ],
         [
           "The Hunchback, Soul of Paris"
         ],
         [
-          "Galinha Pintadinha - O Filme"
+          "Steps"
         ],
         [
-          "Ordinary Angels"
-        ],
-        [
-          "Dr. Seuss' The Grinch",
-          "The Grinch",
-          "O Grinch"
+          "The One and Only Ivan"
         ],
         [
           "Tarot",
           "Tarô da Morte"
         ],
         [
-          "Never Surrender"
+          "Eragon"
         ],
         [
-          "My Best Friend"
+          "Ordinary Angels"
         ]
       ],
       "series": [
@@ -117,34 +118,313 @@
           "Ilhados com a Sogra"
         ],
         [
-          "Valentina and the 12 Signs"
+          "Trinity"
+        ],
+        [
+          "Pride and Prejudice",
+          "Orgulho e Preconceito"
+        ],
+        [
+          "Power"
         ],
         [
           "The Body",
           "O Corpo"
         ],
         [
-          "The Trials of Karen Read"
+          "Toos: The Van der Valk Kidnapping"
         ],
         [
-          "The Empress",
-          "A Imperatriz"
-        ],
-        [
-          "The Law of Beasts"
+          "Salish's 12 Games of Christmas"
         ],
         [
           "De guardia"
         ],
         [
+          "The Hunting Wives"
+        ],
+        [
           "Lottie Dottie Chicken",
           "Galinha Pintadinha"
+        ]
+      ]
+    },
+    "disney": {
+      "movies": [
+        [
+          "Avengers: Endgame",
+          "Vingadores: Ultimato"
         ],
         [
-          "Lupin"
+          "The Dog Stars"
         ],
         [
-          "Salish's 12 Games of Christmas"
+          "Home Alone",
+          "Esqueceram de Mim"
+        ],
+        [
+          "The Fantastic 4: First Steps",
+          "Quarteto Fantástico: Primeiros Passos"
+        ],
+        [
+          "Thunderbolts*"
+        ],
+        [
+          "Avengers: Infinity War",
+          "Vingadores: Guerra Infinita"
+        ],
+        [
+          "The Avengers",
+          "Os Vingadores"
+        ],
+        [
+          "Toy Story 5"
+        ],
+        [
+          "X-Men"
+        ],
+        [
+          "Minions"
+        ]
+      ],
+      "series": [
+        [
+          "Percy Jackson and the Olympians",
+          "Percy Jackson e os Olimpianos"
+        ],
+        [
+          "Tokyo Revengers"
+        ],
+        [
+          "Loki"
+        ],
+        [
+          "VisionQuest"
+        ],
+        [
+          "The Remarried Empress"
+        ],
+        [
+          "Only Murders in the Building"
+        ],
+        [
+          "Merry Berry Love"
+        ],
+        [
+          "Coven Academy"
+        ],
+        [
+          "The Kardashians"
+        ],
+        [
+          "The Voice Brasil"
+        ]
+      ]
+    },
+    "prime": {
+      "movies": [
+        [
+          "Disclosure Day"
+        ],
+        [
+          "The Man with the Bag"
+        ],
+        [
+          "Clashing Through the Snow"
+        ],
+        [
+          "Alarum"
+        ],
+        [
+          "Obsession"
+        ],
+        [
+          "Kalakal"
+        ],
+        [
+          "Christmas Under the Lights"
+        ],
+        [
+          "The Invite"
+        ],
+        [
+          "Harry Potter and the Philosopher's Stone",
+          "Harry Potter e a Pedra Filosofal"
+        ],
+        [
+          "The Hunger Games: Catching Fire",
+          "Jogos Vorazes: Em Chamas"
+        ]
+      ],
+      "series": [
+        [
+          "Maxton Hall - The World Between Us",
+          "Maxton Hall: O Mundo Entre Nós"
+        ],
+        [
+          "The Chosen"
+        ],
+        [
+          "The Lord of the Rings: The Rings of Power",
+          "O Senhor dos Anéis: Os Anéis de Poder"
+        ],
+        [
+          "Blade Runner 2099"
+        ],
+        [
+          "Nine to Six"
+        ],
+        [
+          "Campus Drivers"
+        ],
+        [
+          "See"
+        ],
+        [
+          "Off Campus"
+        ],
+        [
+          "The Walking Dead: Dead City"
+        ],
+        [
+          "Love in Disguise"
+        ]
+      ]
+    },
+    "max": {
+      "movies": [
+        [
+          "Practical Magic 2"
+        ],
+        [
+          "Spider-Man: Brand New Day"
+        ],
+        [
+          "Breeder"
+        ],
+        [
+          "Batman: Knightfall Part 1: Knightfall"
+        ],
+        [
+          "Dune",
+          "Duna"
+        ],
+        [
+          "The End of Oak Street"
+        ],
+        [
+          "The Whistler"
+        ],
+        [
+          "The Night Before"
+        ],
+        [
+          "Anaconda"
+        ],
+        [
+          "Hotel Transylvania 3: Summer Vacation",
+          "Hotel Transilvânia 3: Férias Monstruosas"
+        ]
+      ],
+      "series": [
+        [
+          "MasterChef: Professionals (BR)",
+          "MasterChef Profissionais"
+        ],
+        [
+          "Aeroporto: Área Restrita"
+        ],
+        [
+          "The Wonderfully Weird World of Gumball"
+        ],
+        [
+          "City of God: The Fight Rages On",
+          "Cidade de Deus: A Luta Não Para"
+        ],
+        [
+          "The Gilded Age"
+        ],
+        [
+          "La Promesa"
+        ],
+        [
+          "Dragon Ball Super: Beerus"
+        ],
+        [
+          "Bake Off Brasil: Mão na Massa"
+        ],
+        [
+          "Line of Fire"
+        ],
+        [
+          "Mother"
+        ]
+      ]
+    },
+    "paramount": {
+      "movies": [
+        [
+          "Oscar Shaw"
+        ],
+        [
+          "Scary Movie",
+          "Todo Mundo em Pânico"
+        ],
+        [
+          "Drive Through Fire"
+        ],
+        [
+          "Thieves Highway"
+        ],
+        [
+          "Off the Grid"
+        ],
+        [
+          "Top Gun: Maverick"
+        ],
+        [
+          "Exit Protocol"
+        ],
+        [
+          "The Bayou"
+        ],
+        [
+          "Exit 8"
+        ],
+        [
+          "Passenger"
+        ]
+      ],
+      "series": [
+        [
+          "UFC"
+        ],
+        [
+          "Tulsa King"
+        ],
+        [
+          "Dexter: Resurrection"
+        ],
+        [
+          "Dexter"
+        ],
+        [
+          "South Park"
+        ],
+        [
+          "MobLand"
+        ],
+        [
+          "Ghosts"
+        ],
+        [
+          "Marshals"
+        ],
+        [
+          "Criminal Minds"
+        ],
+        [
+          "Yellowstone"
         ]
       ]
     }
